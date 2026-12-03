@@ -1,89 +1,72 @@
-# 🤖 EduNova AI - Student Assistant Chatbot
+# 🎓 EduNova AI
 
-EduNova AI is a beginner-friendly AI chatbot web app built using **Python** and **Streamlit**.  
-It can understand simple student-related queries, reply with intelligent responses, and even remember user information during conversation.
+**A beginner-friendly student assistant chatbot built with Python and Streamlit.**
 
-This project helped me learn:
-- NLP basics
-- Chatbot architecture
-- Intent recognition
-- Streamlit deployment
-- Conversational AI concepts
+EduNova is a small rule-based chatbot prototype. It recognizes a limited set of student and technology topics using predefined phrases, fuzzy matching, and temporary session memory.
 
----
+> **Important:** EduNova is not an LLM or a general-purpose AI assistant. Its replies come from a curated response set. The project demonstrates basic chatbot structure and Streamlit session handling.
 
-# 🚀 Features
+## Features
 
-✅ Interactive AI chatbot  
-✅ Intent-based response system  
-✅ Randomized responses  
-✅ Conversational memory  
-✅ Streamlit web interface  
-✅ Beginner-friendly architecture     
-✅ Fuzzy NLP matching  
-✅ Chat history  
-✅ AI facts  
-✅Improved UI  
-✅Session handling  
+- Streamlit chat interface
+- Intent categories for greetings, AI, machine learning, robotics, Python, study tips, and goodbyes
+- Exact phrase and fuzzy phrase matching
+- Simple name memory during the current session
+- Chat history during the current session
+- Clear-chat control
 
----
-
-# 🧠 Technologies Used
+## Tech stack
 
 - Python
 - Streamlit
-- Random Library
-- Session State Memory
+- Python `re` and `difflib` standard-library modules
 
----
+## Run locally
 
-#⚡ Installation
+1. Clone the repository:
 
-Clone this repository:
+   ```bash
+   git clone https://github.com/MithravindaU/EduNova-AI.git
+   cd EduNova-AI
+   ```
 
-git clone https://github.com/yourusername/EduNova-AI.git
+2. Install dependencies:
 
-Go into project folder:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-cd EduNova-AI
+3. Start the app:
 
-Install dependencies:
+   ```bash
+   streamlit run app.py
+   ```
 
-pip install streamlit
+## Project structure
 
-Run the application:
+| File | Purpose |
+|---|---|
+| `app.py` | Main Streamlit application |
+| `requirements.txt` | Python dependency |
+| `EduNova AI v1.py` | Original development notebook export |
+| `EduNova AI v2.py` | Later development notebook export |
 
-streamlit run app.py
-----
+The original notebook exports are retained as project history. The recommended entry point is now `app.py`.
 
-Example Interaction
+## Current limitations
 
-You: hi
-Bot: Hello 👋
+- Responses are predefined. The chatbot does not generate new answers.
+- Fuzzy matching can select an unintended category for some phrases.
+- Name memory and chat history are temporary and reset when the Streamlit session ends.
+- There is no user authentication, database, external language model, or persistent memory.
+- The project is an educational prototype, not a production tutoring service.
 
-You: what is ml
-Bot: Machine Learning is AI that learns from data.
+## Learning goals
 
-You: my name is mithra
-Bot: Nice to meet you, mithra!
+This project explores intent matching, basic text normalization, session state, chat history, and building a small interactive Python application.
 
-You: what is my name
-Bot: Your name is mithra
+## Author
 
-----
+**Mithravinda U**
 
-# 🌌  Future Improvements
-
-✅ Voice assistant support  
-✅ AI memory enhancement  
-✅ NLP intent classification  
-✅ PDF question answering  
-✅ LLM integration  
-✅ Modern chatbot UI  
-
----
-
-
-# 👨‍💻 Author
-
-Mithravinda U
+[GitHub profile](https://github.com/MithravindaU)
